@@ -2,13 +2,11 @@ Dependency Injection : a kind of Inversion of Control
 1. Inversion of Control for UI framework
 2. Inversion of Control for breaking dependency 
 
-Second part of IoC, we named "Dependency Injection"
-
+Second part of IoC, we named "Dependency Injection".
 Are you interested in this?
- 
+
 
 http://martinfowler.com/articles/injection.html
-
 lightweight containers help to assemble components from different projects into a cohesive application. 
 these containers is an implementation of common pattern "Inversion of Control" . 
 how this pattern works, the principle of separating configuration from use.
