@@ -12,20 +12,20 @@ these containers is an implementation of common pattern "Inversion of Control" .
 how this pattern works, the principle of separating configuration from use.
 
 
-class MovieLister...
-  private MovieFinder finder;
-  public MovieLister() {
-    finder = new ColonDelimitedMovieFinder("movies1.txt");
-  }
+`class MovieLister...`
+  `private MovieFinder finder;`
+  `public MovieLister() {`
+    `finder = new ColonDelimitedMovieFinder("movies1.txt");`
+  `}`
 
-  public Movie[] moviesDirectedBy(String arg) {
-      List allMovies = finder.findAll();
-      for (Iterator it = allMovies.iterator(); it.hasNext();) {
-          Movie movie = (Movie) it.next();
-          if (!movie.getDirector().equals(arg)) it.remove();
-      }
-      return (Movie[]) allMovies.toArray(new Movie[allMovies.size()]);
-  }
+  `public Movie[] moviesDirectedBy(String arg) {`
+      `List allMovies = finder.findAll();`
+      `for (Iterator it = allMovies.iterator(); it.hasNext();) {`
+          `Movie movie = (Movie) it.next();`
+          `if (!movie.getDirector().equals(arg)) it.remove();`
+      `}`
+      `return (Movie[]) allMovies.toArray(new Movie[allMovies.size()]);`
+  `}`
 
 
 But what if they have a completely different form of storing their movie listing: a SQL database, an XML file, a web service, or just another format of text file? The MovieLister class is dependent on both the MovieFinder interface and upon the implementation. We would prefer it if it were only dependent on the interface, but then how do we make an instance to work with? In this case we need a different class to grab that data. Now because I've defined a MovieFinder interface, this won't alter my moviesDirectedBy method. But I still need to have some way to get an instance of the right finder implementation into place.
