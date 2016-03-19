@@ -3,6 +3,7 @@ Dependency Injection : a kind of Inversion of Control
 2. Inversion of Control for breaking dependency 
 
 Second part of IoC, we named "Dependency Injection"
+
 Are you interested in this?
  
 
