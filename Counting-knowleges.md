@@ -1,1 +1,1 @@
-[[Dependecy Injection|DependencyInjection]]
+[[Dependecy Injection|Dependency Injection]]
