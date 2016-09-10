@@ -1,7 +1,7 @@
 https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/
 
 
-구글 인사팀의 한 그룹은 이 질문에 대한 해답을 데이터와 철저한 분석으로 찾아나섰다: **무엇이 구글 팀을 효과적으로 만드는가?** 
+구글 인사팀의 한 그룹은 데이터와 철저한 분석으로 이 질문에 대한 해답을 찾아나섰다: **무엇이 구글 팀을 효과적으로 만드는가?** 
 
 A group of us in Google's People Operations (what we call HR) set out to answer this question using data and rigorous analysis: **What makes a Google team effective?** We shared our research earlier today with the [[Associated Press|http://bigstory.ap.org/article/8c60341cc1da47e084b8e17e62e83c98/google-searches-itself-build-more-productive-teams]], and we're sharing the findings here, as well.  
   
