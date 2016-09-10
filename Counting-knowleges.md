@@ -1,3 +1,4 @@
+[[Dependecy Injection|DependencyInjection]]
 Dependency Injection : a kind of Inversion of Control
  1. Inversion of Control for UI framework
  2. Inversion of Control for breaking dependency 
