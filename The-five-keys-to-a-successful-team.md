@@ -1,14 +1,19 @@
 https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/
 
 
+구글 인사팀의 한 그룹은 이 질문에 대한 해답을 데이터와 철저한 분석으로 찾아나섰다: **무엇이 구글 팀을 효과적으로 만드는가?** 
+
 A group of us in Google's People Operations (what we call HR) set out to answer this question using data and rigorous analysis: **What makes a Google team effective?** We shared our research earlier today with the [[Associated Press|http://bigstory.ap.org/article/8c60341cc1da47e084b8e17e62e83c98/google-searches-itself-build-more-productive-teams]], and we're sharing the findings here, as well.  
   
 
+지난 2년간, 우리는 200회가 넘는 구글러(구글 직원) 인터뷰를 진행했고 180개의 구글팀의 250개가 넘는 특성을 살폈다. 우리는 우리가 뛰어난 팀을 구성하는 개인적 성향과 기술의 완벽한 조합을 찾을꺼라는데 꽤 자신에 차있었다. 한명의 로즈 장학생, 두명의 외향적인 인물, AngularJS의 핵심인 한명의 엔지니어, 그리고 한명의 박사 Voila. 드림팀이지 않은가?  
 
 Over two years we conducted 200+ interviews with Googlers (our employees) and looked at more than 250 attributes of 180+ active Google teams. We were pretty confident that we'd find the perfect mix of individual traits and skills necessary for a stellar team - take one Rhodes Scholar, two extroverts, one engineer who rocks at AngularJS, and a PhD. Voila. Dream team assembled, right?  
 
 
+우리는 완전히 잘못 생각했었다. **팀에 누가 있는가는 어떻게 팀원들이 협업하고, 어떻게 일을 분담하고, 그리고 어떻게 그들의 기여를 바라보는가보다 덜 중요했다.** 마법 공식은 그만!
 
+  
 We were dead wrong, **Who is on a team matters less than how the team members interact, structure their work, and view their contributions.** So much for that magical algorithm.  
 
 
