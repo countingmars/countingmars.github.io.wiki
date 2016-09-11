@@ -17,7 +17,7 @@ Over two years we conducted 200+ interviews with Googlers (our employees) and lo
 We were dead wrong, **Who is on a team matters less than how the team members interact, structure their work, and view their contributions.** So much for that magical algorithm.  
 
   
-우리는 성공적인 팀과 그렇지 않은 팀을 구별할 수 있는 다섯개의 핵심 역학(key dynamics)를 배웠다.
+우리는 성공적인 팀과 그렇지 않은 팀을 구별할 수 있는 다섯개의 핵심 역학(key dynamics)를 배웠다.   
 1. 심리적 안전성: 안전하지 못하다거나 당황스러운 느낌을 받지 않으면서 팀에서 모험을 해볼 수 있는가? 팀원은 다른 팀원들 앞에서 새로운 시도나 자신의 취약점 노출에 안전하다고 느낀다.  
 2. 신뢰성: 서로가 시간을 어기지 않고 높은 수준의 일을 하는 것을 신뢰할 수 있는가? 팀원은 계획대로 일을 완료하고 구글의 탁월함을 위한 높은 기준을 만족한다.  
 3. 구조와 명확성: 목표, 역할 그리고 실행 계획은 명확한가? 팀원은 명확한 역할, 계획, 목표를 가지고 있다.  
