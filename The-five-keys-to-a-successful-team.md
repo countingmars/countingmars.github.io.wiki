@@ -42,7 +42,9 @@ We learned that there are five key dynamics that set successful teams apart from
 If you answered "yes" to the five questions above, congrats! You're probably on a high performing team. And if not, not all hope is lost. This is a shortcut to help you figure out where to focus, how to get better, and a way to talk about this concept with your teammates in a structured way.  
  
  
-심리적 안전감은 우리가 찾은 다섯개의 핵심 역학 중에서 월등히 가장 중요한 것이었다. 그것은 나머지 4개의 토대였다. 어떻게 그럴 수 있을까? 당신의 팀원들 사이에서 모험을 하는 것은 단순한 것 같지만 당신이 참여했던 지난 프로젝트를 떠올려보자. 
+심리적 안전감은 우리가 찾은 다섯개의 핵심 역학 중에서 월등히 가장 중요한 것이었다. 그것은 나머지 4개의 토대였다. 어떻게 그럴 수 있을까? 당신의 팀원들 사이에서 모험을 하는 것은 단순한 것 같지만 당신이 참여했던 지난 프로젝트를 떠올려보자. 당신은 마치 당신만이 예외인 것 처럼 보일 수 있는 위험없는 목표를 요구할 수 있었다고 생각하는가? 혹은 뭘 모르는 사람으로 인식되는 것을 피하기 위해, 무엇인가를 명확히하지 않고 지속하는 것을 택했었나?  
+
+
 
 Psychological safety was far and away the most important of the five dynamics we found -- it's the underpinning of the other four. How could that be? Taking a risk around your team members seems simple. But remember the last time you were working on a project. Did you feel like you could ask what the goal was without the risk of sounding like you're the only one out of the loop? Or did you opt for continuing without clarifying anything, in order to avoid being perceived as someone who is unaware?  
 
