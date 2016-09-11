@@ -16,7 +16,15 @@ Over two years we conducted 200+ interviews with Googlers (our employees) and lo
   
 We were dead wrong, **Who is on a team matters less than how the team members interact, structure their work, and view their contributions.** So much for that magical algorithm.  
 
+  
+우리는 성공적인 팀과 그렇지 않은 팀을 구별할 수 있는 다섯개의 핵심 역학(key dynamics)를 배웠다.
+1. 심리적 안전성: 안전하지 못하다거나 당황스러운 느낌을 받지 않으면서 팀에서 모험을 해볼 수 있는가? 팀원은 다른 팀원들 앞에서 새로운 시도나 자신의 취약점 노출에 안전하다고 느낀다.  
+2. 신뢰성: 서로가 시간을 어기지 않고 높은 수준의 일을 하는 것을 신뢰할 수 있는가? 팀원은 계획대로 일을 완료하고 구글의 탁월함을 위한 높은 기준을 만족한다.  
+3. 구조와 명확성: 목표, 역할 그리고 실행 계획은 명확한가? 팀원은 명확한 역할, 계획, 목표를 가지고 있다.  
+4. 일의 의미: 우리 개개인에게도 중요한 일을 우리는 하고 있는가? 일은 팀원에게 개인적으로도 중요하다.   
+5. 일의 영향: 우리가 하는 일이 중요하다는 것을 근본적으로 믿고 있는가? 팀원은 그들의 일이 중요하고 변화를 만들 것이라고 생각한다.  
 
+ 
 
 We learned that there are five key dynamics that set successful teams apart from other teams at Google:  
 
@@ -28,10 +36,13 @@ We learned that there are five key dynamics that set successful teams apart from
 
 
   
+만약 위의 다섯가지 질문에 "예"라고 답한다면, 축하한다! 당신은 아마도 높은 성과의 팀에 참여하고 있는거다. 만약 그렇지 않더라도 모든 희망이 사라진 것은 아니다. 위 질문은 집중해야 할 곳이 어디인지, 어떻게 나아질 수 있는지, 그리고 이 개념을 당신의 동료들과 체계적인 방식으로 이야기하기 위해 당신의 생각(figure out)을 돕는 손쉬운 방법(shortcut)이다.  
+
 
 If you answered "yes" to the five questions above, congrats! You're probably on a high performing team. And if not, not all hope is lost. This is a shortcut to help you figure out where to focus, how to get better, and a way to talk about this concept with your teammates in a structured way.  
  
  
+심리적 안전감은 우리가 찾은 다섯개의 핵심 역학 중에서 월등히 가장 중요한 것이었다. 그것은 나머지 4개의 토대였다. 어떻게 그럴 수 있을까? 당신의 팀원들 사이에서 모험을 하는 것은 단순한 것 같지만 당신이 참여했던 지난 프로젝트를 떠올려보자. 
 
 Psychological safety was far and away the most important of the five dynamics we found -- it's the underpinning of the other four. How could that be? Taking a risk around your team members seems simple. But remember the last time you were working on a project. Did you feel like you could ask what the goal was without the risk of sounding like you're the only one out of the loop? Or did you opt for continuing without clarifying anything, in order to avoid being perceived as someone who is unaware?  
 
