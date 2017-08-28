@@ -82,7 +82,7 @@ case number < 12:
 ```
 
 ##### Defer 
-defer 구문은 함수의 실행을 함수가 가장 뒤로 미룬다.
+defer 구문은 실행을 뒤로 미룬다. 함수가 종료된 이후에 defer로 지정된 구문이 실행된다고 보면 된다.
 ```
 func print() {
     defer fmt.Println("hi")
