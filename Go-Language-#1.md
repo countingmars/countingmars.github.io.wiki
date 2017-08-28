@@ -63,8 +63,8 @@ func add(x, y int) int {
 ```
 
 ##### Multiple results
-함수는 여러개의 값을 반환할 수 있다.
-교환(swap) 함수를 예로 들어보자.
+함수는 여러개의 값을 반환할 수 있다.  
+swap 함수를 예로 들어보자.
 ```
 func swap(x, y string) (string, string) {
 	return y, x
@@ -106,7 +106,7 @@ var a, b int = 1, 2
 ```
 초기화될 때 타입을 예측할 수 있으므로, 타입 표기를 생략할 수도 있다.
 ```
-var a, b,c = 1, 2, "hi"
+var a, b, c = 1, 2, "hi"
 ```
 
 ##### Short variable declarations
@@ -119,7 +119,7 @@ a := 1
 따라서 := 를 함수 외부에서는 사용할 수 없다.
 
 ##### Zero values
-초기화없는 변수는 zero value를 가지게 된다.
+초기화 하지않는 변수는 zero value를 가지게 된다.
 각 타입별 zero value는 다음과 같다.
 - 숫자형 : 0 
 - 불린형 : false
