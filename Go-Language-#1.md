@@ -1,14 +1,18 @@
 ### A Tour of Go
 
 ##### Package
-Go 프로그램은 main 패키지가 엔트리이다.
+Go 프로그램은 main 패키지가 실행의 시작지점이다.
 패키지 선언은 이렇게 한다.
-```package main```
 
-또한 main 패키지의 main() 함수에서 시작된다.
 ```
+package main
+```
+
+또한 main() 함수부터 실행된다.
+```
+package main
 func main() {
-	...
+    // entry point of this program
 }
 ```
 
