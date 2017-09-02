@@ -197,4 +197,58 @@ var m map[string]Vertex {
    "google": Vertex { 37.42202, -122.08408 }
 }
 ```
+만약 map의 값이 정확한 특정 타입이라면 생략할 수 있다.
+```
+var m map[string]Vertex {
+   "bell labs": { 40.68433, -74.39967 },
+   "google": { 37.42202, -122.08408 }
+}
+```
 
+##### Mutating maps
+delete 함수로 요소를 삭제할 수 있다.
+```
+m[key] = item
+delete(m, key)
+```
+조회는 이런 식으로 할 수 있다.
+```
+item = m[key]
+```
+만약 key에 값이 존재하지 않는다면 zero value가 반환된다. 존재 여부는 두번째 반환값에 boolean 값으로 알 수 있다.
+```
+item, ok = m[key]
+if ok { fmt.Println(item) }
+```
+
+##### Function values
+함수가 값으로 취급된다는 말의 의미는 함수 자체가 파라미터나 반환값이 될 수 있다는 의미이다.  
+```
+func compute(fn func(float64, float64) float64) float64 {
+    return fn(3, 4)
+}
+func main() {
+    adder := func(a, b float64) float64 {
+        return a + b
+    } 
+    sum := compute(adder)
+    fmt.Println(sum)
+}
+```
+##### Function closures
+function value가 함수 외부의 변수를 참조할 경우, closure가 된다.
+```
+func createAdder() func(int) int {
+    sum := 0
+    return func(v int) int {
+        sum += v
+        return sum
+    }
+}
+func main() {
+    add := createAdder()
+    add(1)
+    add(3)
+}
+```
+ 
