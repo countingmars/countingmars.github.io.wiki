@@ -103,4 +103,98 @@ slice := array[0:5]
 슬라이스의 capacity는 슬라이스 뒤에 숨어있는 배열의 아이템 갯수이다.
 슬라이스의 length는 len(s)으로 알 수 있고, capacity는 cap(s)으로 알 수 있다.
 
-... ing ...
+https://tour.golang.org/moretypes/11  
+위 예제에서 어떻게 drop이 이루어지냐?
+```
+s := []int{2, 3, 5, 7, 11, 13}
+s = s[:0] // len(s) = 0, cap(s) = 6
+s = s[:4] // len(s) = 4, cap(s) = 6, cap이 6.
+s = s[2:] // len(s) = 4, cap(s) = 4, cap이 4! 어떻게 앞의 요소들을 slice 했을 때만 drop 되냐?
+``` 
+
+##### nil slices
+nil slice는 cap(s), len(s)가 모두 0이고, array에 대한 참조를 가지지 않는다.
+```
+var s []int
+if s == nil {
+    fmt.Println("nil slice!")
+}
+```
+
+##### Creating a slice with make
+make 함수로도 slice를 만들 수 있다. 이 방식으로 dynamically-sized 배열을 만들 수 있다.  
+make 함수는 빈 배열을 만들고, 그 배열을 참조하는 slice를 반환한다.
+```
+a := make([]int, 5)  // len = 5 지정
+b := make([]int, 0, 5) // len = 0, cap = 5 지정
+```
+##### Slices of slices
+slice의 slice는 뭘까?
+이차원 slice를 의미한다.
+
+```
+board := [][]string { 
+    []string { "_", "_", "_" },
+    []string { "_", "_", "_" },
+    []string { "_", "_", "_" },
+}
+board[0][0] = "X"
+board[2][2] = "O"
+for i := 0; i < len(board); i++ {
+    fmt.Println("%s", strings.Join(board[i], " "))
+}
+```
+
+##### Appending to a slice
+`func append(s []T, vs ...T) []T`  
+slice에 새로운 요소를 추가하고 그 결과 slice를 반환하는 함수이다.  
+
+만약 slice가 참조하는 array의 범위를 넘어서면 어떻게 될까? 새로운 array를 만들어서 반환해준다. 편하지?
+```
+s = []int { 1, 2, } 
+s = append(s, 3)
+s = append(s, 4, 5, 6, 7)
+```
+
+##### Range
+for 반복문에서의 `range`는 map이나 slice를 순회한다.
+```
+pow := []int { 1, 2, 4, 8, 16, 32 }
+for i, v := range pow {
+    fmt.Printf("%d, %d\n", i, v)
+}
+```
+i는 slice의 인덱스, v는 해당 인덱스의 값이다. (맵이라면 key와 value 겠지?)
+
+만약 value가 불필요하다면 `, v`를 생략하면 된다.  
+만약 index가 불필요하다면 _를 사용하면 된다. 
+```
+for _, v := range pow { ... }
+```
+
+##### Maps
+maps는 key와 value를 연결시켜준다.  
+map의 zero value는 nil이고, 새로운 요소를 추가할 수 없다.
+
+make함수로 준비된(ready for use) map을 만들 수 있다.
+```
+type Vertex struct {
+    Lat, Lon float64
+} 
+var m map[string]Vertex 
+
+func main() {
+    m = make(map[string]Vertex)
+    m["bell labs"] = Vertex { 40.68433, -74.39967, }
+    fmt.Println(m["bell labs"])
+}
+```
+
+##### Map literals
+```
+var m map[string]Vertex {
+   "bell labs": Vertex { 40.68433, -74.39967 },
+   "google": Vertex { 37.42202, -122.08408 }
+}
+```
+
