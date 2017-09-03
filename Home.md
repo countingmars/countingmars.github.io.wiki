@@ -6,6 +6,6 @@
 
 [[Go Language #2 - flow control]]
 
-[[Go Language #3]]
+[[Go Language #3 - more types]]
 
 [[Go Langauge #4 - methods]]
