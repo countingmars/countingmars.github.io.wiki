@@ -1,4 +1,4 @@
-### A Tour of Go
+https://tour.golang.org/basics/1
 
 ##### Package
 Go 프로그램은 main 패키지가 실행의 시작지점이다.  
