@@ -4,7 +4,7 @@
 
 [[Go Language #1 - basics]] 
 
-[[Go Language #2]]
+[[Go Language #2 - flow control]]
 
 [[Go Language #3]]
 
