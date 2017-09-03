@@ -47,3 +47,55 @@ func main() {
     p.add() // it's also ok, interpreted as (*p).add()
 }
 ```
+### Choosing a value or pointer receiver
+pointer receiver를 써야 하는 두 가지 이유.
+1. receiver의 값을 변경하고 싶을 때
+2. receiver의 복사 비용을 줄이고 싶을 때 (receiver가 거대한 객체라면 더욱 효과적)
+
+일반적으로 특정 type에 대한 receiver는 모두 pointer receiver이거나 혹은 모두 value receiver이어야 한다. 왜 그런지는 뒤에서 좀더 살펴보자.
+
+
+### Interfaces
+interface는 method signature의 집합이다.  
+그리고 struct는 interface의 관계는 모호한 편이다. 쉽게 말하면 struct가 interface를 구현하기 위한 키워드는 go에서 제공되지 않는다.
+ 단지 특정 struct의 method와 interface의 method가 일치한다면 특정 struct는 interface로 취급될 수 있다.   
+예제가 이해가 빠를 듯 하다. 예제를 주석과 함께 읽어보자.
+```
+// Adder 인터페이스를 정의한다.
+type Adder interface {
+    Add() int // method signature이다.
+}
+type Pair {
+    a, b int
+} 
+// Pair 타입이 Adder 인터페이스에 정의된 method인 Add()를 구현하고 있다.
+func (pair Pair) Add() int {
+    return pair.a + pair.b
+}
+func main() {
+    var adder Adder
+    adder = Pair {1, 2} // adder 인터페이스에 Pair 객체를 할당한다.
+    fmt.Println(adder.Add())
+}
+```
+
+### Interface values
+interface value는 (value, type)의 튜플로 간주할 수도 있다.  
+interface의 method가 호출되면 receiver로 value가 전달되고, type에서 정의된 method가 호출된다.
+
+### Interface values with nil underlying values
+nil에 대한 메서드 호출은 보통 다른 언어에서는 null pointer exception을 발생시키지만, go에서는 nil receiver를 우아하게 제어하는 코드를 작성할 수 있다.
+```
+func (pair Pair) add() int {
+    if (pair == nil) { return } 
+    ...
+}
+var adder Adder
+var pair Pair
+adder = pair
+adder.add()
+```
+위의 코드에서 interface value인 adder는 Pair 타입의 nil value의 참조하고 있음을 이해하자.  
+
+### empty interface
+empty interface는 method signauture를 하나도 가지지 않는 interface이다. 이런 interface는 모든 타입을 처리할 수 있다. 예를 들어 fmt.Println()은 empty interface를 여러개 받을 수 있는 메서드이다.
