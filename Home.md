@@ -7,3 +7,5 @@
 [[Go Language #2]]
 
 [[Go Language #3]]
+
+[[Go Langauge #4 - methods]]
