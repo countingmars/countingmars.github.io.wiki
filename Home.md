@@ -9,3 +9,5 @@
 [[Go Language #3 - more types]]
 
 [[Go Langauge #4 - methods]]
+
+[[Values, Principles]]
